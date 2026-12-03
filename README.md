@@ -10,9 +10,6 @@ OpenStreetMap object.
 - `data/utegym-och-motionsspar-sverige.csv` (UTF-8, comma separated)
 - `data/utegym-och-motionsspar-sverige.json`
 
-Browse it on a map, by county and municipality, with a ready workout for each place:
-**https://amblecoach.com/sv/traning-utomhus/**
-
 ## Source and licence
 
 The data comes from [OpenStreetMap](https://www.openstreetmap.org/copyright), mapped by volunteers, fetched
@@ -21,12 +18,12 @@ through the Overpass API and sorted into Swedish municipalities and counties by 
 Licensed under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/), the same
 licence as OpenStreetMap. If you use it, credit:
 
-> © OpenStreetMap contributors. Compiled by Amble (amblecoach.com).
+> © OpenStreetMap contributors. Compiled by Amble (amble.coach).
 
 and share any adapted database under ODbL. Something missing or wrong? Fix it in OpenStreetMap
 (tag `leisure=fitness_station` for outdoor gyms) and it shows up here at the next refresh.
 
-Made by [Amble](https://amblecoach.com), an AI fitness coach app.
+Made by [Amble](https://amble.coach), an AI fitness coach app.
 
 ## Cite
 
